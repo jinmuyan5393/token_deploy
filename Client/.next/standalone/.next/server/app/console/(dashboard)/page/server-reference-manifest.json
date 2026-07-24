@@ -1,0 +1,17 @@
+{
+  "node": {
+    "00b51c969f549124c088b5a99b941dcae0c10f6c09": {
+      "workers": {
+        "app/console/(dashboard)/page": {
+          "moduleId": 954846,
+          "async": false,
+          "exportedName": "signOut",
+          "filename": "actions/auth.ts"
+        }
+      },
+      "exportedName": "signOut",
+      "filename": "actions/auth.ts"
+    }
+  },
+  "edge": {}
+}

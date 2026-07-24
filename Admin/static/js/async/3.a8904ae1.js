@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunk_app_main=self.webpackChunk_app_main||[]).push([["3"],{6486:function(n,e,t){t.r(e),t.d(e,{default:function(){return c}});var u=t(9305),r=t(4516),a=t(3923),c=(0,a.defineComponent)((0,r._)((0,u._)({},{name:"UserInfo"}),{__name:"index",setup:function(n){return function(n,e){return(0,a.openBlock)(),(0,a.createElementBlock)("div",null," user-center ")}}}))}}]);
+//# sourceMappingURL=3.a8904ae1.js.map

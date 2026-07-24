@@ -1,0 +1,29 @@
+{
+  "node": {
+    "6004e165ee64b28e05d4f421f9e86b41a69079df8e": {
+      "workers": {
+        "app/(auth)/sign-in/page": {
+          "moduleId": 36267,
+          "async": false,
+          "exportedName": "signIn",
+          "filename": "actions/auth.ts"
+        }
+      },
+      "exportedName": "signIn",
+      "filename": "actions/auth.ts"
+    },
+    "407fee944df933dbc0aa4bf7876fa9d081dd4a3a45": {
+      "workers": {
+        "app/(auth)/sign-in/page": {
+          "moduleId": 36267,
+          "async": false,
+          "exportedName": "verifyTwoFA",
+          "filename": "actions/auth.ts"
+        }
+      },
+      "exportedName": "verifyTwoFA",
+      "filename": "actions/auth.ts"
+    }
+  },
+  "edge": {}
+}

@@ -1,0 +1,17 @@
+{
+  "node": {
+    "402e4e1124c558529487900828ae8f891a093bc6f1": {
+      "workers": {
+        "app/docs/[[...slug]]/page": {
+          "moduleId": 299175,
+          "async": false,
+          "exportedName": "setLocale",
+          "filename": "actions/locale.ts"
+        }
+      },
+      "exportedName": "setLocale",
+      "filename": "actions/locale.ts"
+    }
+  },
+  "edge": {}
+}

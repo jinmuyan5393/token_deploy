@@ -1,0 +1,17 @@
+{
+  "node": {
+    "40a88dd954c50926f3ad9af2cb2e920747a72510fb": {
+      "workers": {
+        "app/(auth)/forgot-password/page": {
+          "moduleId": 212459,
+          "async": false,
+          "exportedName": "requestPasswordReset",
+          "filename": "actions/auth.ts"
+        }
+      },
+      "exportedName": "requestPasswordReset",
+      "filename": "actions/auth.ts"
+    }
+  },
+  "edge": {}
+}

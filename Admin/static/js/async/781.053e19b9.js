@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunk_app_main=self.webpackChunk_app_main||[]).push([["781"],{6012:function(n,e,a){a.r(e),a.d(e,{default:function(){return o}});var t=a(9305),u=a(4516),r=a(3923),o=(0,r.defineComponent)((0,u._)((0,t._)({},{name:"DashboardPage"}),{__name:"index",setup:function(n){return function(n,e){return(0,r.openBlock)(),(0,r.createElementBlock)("div",null," dashboard ")}}}))}}]);
+//# sourceMappingURL=781.053e19b9.js.map

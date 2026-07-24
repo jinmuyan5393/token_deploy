@@ -1,0 +1,101 @@
+{
+  "node": {
+    "00b51c969f549124c088b5a99b941dcae0c10f6c09": {
+      "workers": {
+        "app/console/profile/page": {
+          "moduleId": 558429,
+          "async": false,
+          "exportedName": "signOut",
+          "filename": "actions/auth.ts"
+        }
+      },
+      "exportedName": "signOut",
+      "filename": "actions/auth.ts"
+    },
+    "402e4e1124c558529487900828ae8f891a093bc6f1": {
+      "workers": {
+        "app/console/profile/page": {
+          "moduleId": 558429,
+          "async": false,
+          "exportedName": "setLocale",
+          "filename": "actions/locale.ts"
+        }
+      },
+      "exportedName": "setLocale",
+      "filename": "actions/locale.ts"
+    },
+    "40224ca5e6388431e536a06d08d92aa432d6c46abc": {
+      "workers": {
+        "app/console/profile/page": {
+          "moduleId": 558429,
+          "async": false,
+          "exportedName": "updateProfile",
+          "filename": "actions/user.ts"
+        }
+      },
+      "exportedName": "updateProfile",
+      "filename": "actions/user.ts"
+    },
+    "40d6b612415149e5ff15c939ed8a318f400eb52088": {
+      "workers": {
+        "app/console/profile/page": {
+          "moduleId": 558429,
+          "async": false,
+          "exportedName": "disableTwoFA",
+          "filename": "actions/twofa.ts"
+        }
+      },
+      "exportedName": "disableTwoFA",
+      "filename": "actions/twofa.ts"
+    },
+    "402ea2b49976a087abb5ece09fae3ba0da624c8c2a": {
+      "workers": {
+        "app/console/profile/page": {
+          "moduleId": 558429,
+          "async": false,
+          "exportedName": "enableTwoFA",
+          "filename": "actions/twofa.ts"
+        }
+      },
+      "exportedName": "enableTwoFA",
+      "filename": "actions/twofa.ts"
+    },
+    "005b3d48d83c94c465a6cb50a360c37a88ee929ff3": {
+      "workers": {
+        "app/console/profile/page": {
+          "moduleId": 558429,
+          "async": false,
+          "exportedName": "getTwoFAStatus",
+          "filename": "actions/twofa.ts"
+        }
+      },
+      "exportedName": "getTwoFAStatus",
+      "filename": "actions/twofa.ts"
+    },
+    "4040053d473f5aeb1522ba9a422351fbbd5c6b9bf1": {
+      "workers": {
+        "app/console/profile/page": {
+          "moduleId": 558429,
+          "async": false,
+          "exportedName": "regenerateBackupCodes",
+          "filename": "actions/twofa.ts"
+        }
+      },
+      "exportedName": "regenerateBackupCodes",
+      "filename": "actions/twofa.ts"
+    },
+    "0046766970ace58ea2f65645530bef10aa24576e49": {
+      "workers": {
+        "app/console/profile/page": {
+          "moduleId": 558429,
+          "async": false,
+          "exportedName": "setupTwoFA",
+          "filename": "actions/twofa.ts"
+        }
+      },
+      "exportedName": "setupTwoFA",
+      "filename": "actions/twofa.ts"
+    }
+  },
+  "edge": {}
+}

@@ -1,0 +1,29 @@
+{
+  "node": {
+    "40f994d8517f3e3e46f655b739307e521b0c510537": {
+      "workers": {
+        "app/(auth)/sign-up/page": {
+          "moduleId": 665995,
+          "async": false,
+          "exportedName": "signUp",
+          "filename": "actions/auth.ts"
+        }
+      },
+      "exportedName": "signUp",
+      "filename": "actions/auth.ts"
+    },
+    "401d9b8dbf79d91d0b1a0851ab95db23d979619b66": {
+      "workers": {
+        "app/(auth)/sign-up/page": {
+          "moduleId": 665995,
+          "async": false,
+          "exportedName": "sendVerificationEmail",
+          "filename": "actions/auth.ts"
+        }
+      },
+      "exportedName": "sendVerificationEmail",
+      "filename": "actions/auth.ts"
+    }
+  },
+  "edge": {}
+}

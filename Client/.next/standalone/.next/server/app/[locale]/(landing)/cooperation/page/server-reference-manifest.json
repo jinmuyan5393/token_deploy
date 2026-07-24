@@ -1,0 +1,29 @@
+{
+  "node": {
+    "00b51c969f549124c088b5a99b941dcae0c10f6c09": {
+      "workers": {
+        "app/[locale]/(landing)/cooperation/page": {
+          "moduleId": 282031,
+          "async": false,
+          "exportedName": "signOut",
+          "filename": "actions/auth.ts"
+        }
+      },
+      "exportedName": "signOut",
+      "filename": "actions/auth.ts"
+    },
+    "408ec67c209f91091f76451ea6beb1e6d165957d97": {
+      "workers": {
+        "app/[locale]/(landing)/cooperation/page": {
+          "moduleId": 282031,
+          "async": false,
+          "exportedName": "submitPartnershipIntent",
+          "filename": "actions/partnership.ts"
+        }
+      },
+      "exportedName": "submitPartnershipIntent",
+      "filename": "actions/partnership.ts"
+    }
+  },
+  "edge": {}
+}

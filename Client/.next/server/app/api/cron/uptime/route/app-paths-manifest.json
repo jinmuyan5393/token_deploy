@@ -1,0 +1,3 @@
+{
+  "/api/cron/uptime/route": "app/api/cron/uptime/route.js"
+}
